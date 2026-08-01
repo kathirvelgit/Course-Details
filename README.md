@@ -33,5 +33,5 @@ A responsive **React Blog Application** built using **React.js** and **React Rou
 
 ### 💼 LinkedIn
 
-[Kathirvel G K] (https://www.linkedin.com/in/kathirvel-gk/)
+[Kathirvel G](https://www.linkedin.com/in/kathirvel-gk/)
 
