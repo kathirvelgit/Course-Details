@@ -1,16 +1,37 @@
-# React + Vite
+# 📝 React Blog Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive **React Blog Application** built using **React.js** and **React Router DOM**. The application displays blogs from different technology domains such as **Full Stack Development**, **Data Science**, **Cyber Security**, and **Artificial Intelligence**. Users can browse blogs by category and view detailed blog information through dynamic routing.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 📚 Display all blogs dynamically using `.map()`
+- 🏷️ Filter blogs by category
+- 🔗 Dynamic routing using React Router DOM
+- 📄 Individual blog details page
+- 🖼️ Responsive blog cards with images
+- 📱 Responsive design for Desktop, Tablet, and Mobile
+- 🎨 Modern and clean UI
+- 🔍 Search bar in the header (UI)
+- 🧭 Navigation between categories
+- ⚡ Built with reusable React components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ React.js
+- 🛣️ React Router DOM
+- 🎨 CSS3
+- 🧩 JavaScript (ES6+)
+- 📄 HTML5
+
+---
+
+## 🤝 Connect with Me
+
+### 💼 LinkedIn
+
+[Kathirvel G K] (https://www.linkedin.com/in/kathirvel-gk/)
+
