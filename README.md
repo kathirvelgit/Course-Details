@@ -1,4 +1,4 @@
-# 📝 React Blog Application
+# 📝 React Blog Application - Course Details
 
 A responsive **React Blog Application** built using **React.js** and **React Router DOM**. The application displays blogs from different technology domains such as **Full Stack Development**, **Data Science**, **Cyber Security**, and **Artificial Intelligence**. Users can browse blogs by category and view detailed blog information through dynamic routing.
 
